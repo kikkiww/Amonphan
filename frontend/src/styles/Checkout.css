@@ -1,0 +1,138 @@
+.checkoutPage-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  padding: 40px 60px;
+  background: #f2f2f0;
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ฟอร์มข้อมูลผู้ใช้ */
+.checkoutPage-form {
+  flex: 2;
+  background: #f2f2f0;
+  padding: 25px 30px;
+  margin-top: 80px;
+}
+
+.checkoutPage-form h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.checkoutPage-row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 15px;
+}
+
+.checkoutPage-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.checkoutPage-form label {
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.checkoutPage-form input {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.checkoutPage-form input:focus {
+  border-color: #4f46e5;
+}
+
+/* สรุปคำสั่งซื้อ */
+.checkoutPage-summary {
+  flex: 1.3;
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 20px;
+  margin-top: 80px;
+}
+
+.checkoutPage-summary h3 {
+  display: flex;
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #333;
+  justify-content: space-between;
+}
+
+.checkoutPage-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  padding-bottom: 12px;
+}
+
+.checkoutPage-item strong {
+  font-size: 15px;
+  color: #222;
+}
+
+.checkoutPage-item p {
+  font-size: 13px;
+  color: #666;
+  margin: 4px 0;
+}
+
+.checkoutPage-price {
+  font-weight: 600;
+  font-size: 14px;
+  color: red;
+}
+
+.checkoutPage-total {
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+  margin-top: 20px;
+  font-weight: bold;
+  color: #222;
+}
+
+.checkoutPage-btn {
+  margin-top: 25px;
+  width: 100%;
+  padding: 14px;
+  background: #4caf50;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.checkoutPage-btn:hover {
+  background: #43a047;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .checkoutPage-container {
+    flex-direction: column;
+  }
+
+  .checkoutPage-form,
+  .checkoutPage-summary {
+    width: 100%;
+  }
+}

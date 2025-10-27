@@ -1,0 +1,128 @@
+.shop-account {
+  display: flex;
+  background-color: #f5f5f5;
+}
+
+.account-page {
+  flex: 1;
+  background-color: #f2f2f0;
+  padding: 40px 60px;
+  min-height: 100vh;
+  color: #333;
+}
+.account-page h4 {
+  font-weight: bold;
+  margin-top: 80px;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 10px;
+  color: #333;
+}
+
+.account-form {
+  max-width: 700px;
+}
+
+.form-grop,
+.form-rom {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-rom > div {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #555;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #fefefe;
+}
+
+input:disabled {
+  background-color: #f0f0f0;
+}
+select {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #fff;
+  color: #333;
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 5'%3E%3Cpath fill='%23999' d='M2 0L0 2h4zM2 5L0 3h4z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 12px;
+  transition: border-color 0.3s ease;
+}
+
+select:focus {
+  border-color: #5c9ded;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(92, 157, 237, 0.2);
+}
+
+select:disabled {
+  background-color: #f5f5f5;
+  color: #999;
+  cursor: not-allowed;
+}
+.account-form {
+  max-width: auto;
+  /* background: #fff; */
+  padding: 25px 30px;
+  /* border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1); */
+}
+
+.form-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #333;
+}
+
+.form-group input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #4caf50;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.4);
+}
+
+.update-btn {
+  background: linear-gradient(135deg, #4caf50, #2e7d32);
+  /* color: #fff; */
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.update-btn:hover {
+  background: linear-gradient(135deg, #66bb6a, #388e3c);
+  transform: translateY(-2px);
+}

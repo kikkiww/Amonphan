@@ -1,0 +1,190 @@
+.shop-success-wrapper {
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  font-family: "Prompt", sans-serif;
+  max-width: 600px;
+  margin: 120px auto 40px auto;
+}
+
+/* 🔹 Progress Steps */
+.setup-progress {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+}
+
+.progress-step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  color: #9ca3af;
+  font-size: 15px;
+  transition: color 0.3s ease;
+}
+
+.progress-step.active {
+  color: #4caf50;
+  font-weight: 700;
+}
+
+.progress-step.completed {
+  color: #000;
+  font-weight: 600;
+}
+
+.progress-line {
+  width: 50px;
+  height: 2px;
+  background: #c8e6c9;
+  border-radius: 2px;
+  transition: background 0.3s ease;
+}
+
+.progress-step.completed + .progress-line {
+  background: linear-gradient(90deg, #2e7d32, #4caf50);
+}
+
+.progress-step.active + .progress-line {
+  background: linear-gradient(90deg, #a5d6a7, #66bb6a);
+}
+
+/* 🔸 Summary Card */
+.shop-success-card {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  padding: 45px 50px;
+  width: 520px;
+  max-width: 95%;
+  animation: fadeIn 0.4s ease;
+  border-top: 5px solid #4caf50;
+}
+
+.shop-success-card h2 {
+  font-size: 24px;
+  color: #1b4332;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.shop-success-card .subtitle {
+  color: #4b5563;
+  font-size: 15px;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+/* 🔹 Info Section */
+.info-section {
+  border-top: 1px solid #e0e0e0;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 15px 0;
+  margin-bottom: 30px;
+  background: #f9fafb;
+  border-radius: 10px;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  font-size: 15px;
+  border-bottom: 1px dashed #e0e0e0;
+}
+
+.info-item:last-child {
+  border-bottom: none;
+}
+
+.label {
+  color: #2e7d32;
+  font-weight: 600;
+  width: 40%;
+}
+
+.value {
+  flex: 1;
+  color: #333;
+  text-align: left;
+  font-weight: 500;
+}
+
+.edit-btn {
+  background: #e8f5e9;
+  border: 1px solid #c8e6c9;
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-size: 13px;
+  color: #2e7d32;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 600;
+}
+
+.edit-btn:hover {
+  background: #c8e6c9;
+  border-color: #66bb6a;
+  color: #1b5e20;
+}
+
+/* ✅ Confirm Button */
+.confirm-section {
+  text-align: center;
+}
+
+.confirm-btn {
+  padding: 14px 30px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #4caf50, #2e7d32);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+}
+
+.confirm-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(46, 125, 50, 0.4);
+  background: linear-gradient(135deg, #66bb6a, #388e3c);
+}
+
+/* 🔸 Animation */
+@keyframes fadeIn {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* 🔹 Responsive */
+@media (max-width: 600px) {
+  .shop-success-card {
+    padding: 30px 25px;
+  }
+
+  .info-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+
+  .edit-btn {
+    align-self: flex-end;
+  }
+}

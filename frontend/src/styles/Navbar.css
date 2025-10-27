@@ -1,0 +1,121 @@
+.navbar {
+  display: flex !important;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  justify-content: space-between;
+  align-items: center;
+  padding: 17px 40px;
+  background-color: #f2f2f0;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 250px;
+}
+
+.logo {
+  color: red;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.search {
+  width: 550px;
+  padding: 8px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  background-color: #f2f2f0;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  font-weight: bold;
+}
+
+.actions a {
+  margin-right: 12px;
+  text-decoration: none;
+  font-weight: bold;
+  color: #333;
+}
+
+.icon-group {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.actions button {
+  font-size: 18px;
+  color: #000;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.actions button:hover {
+  color: #ff0019;
+}
+
+.actions svg {
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.actions svg:hover {
+  transform: scale(1.1);
+}
+.logout-btn {
+  background: none;
+  border: none;
+  color: #000;
+  font-size: 14px;
+  margin-left: 10px;
+  cursor: pointer;
+  padding: 6px 8px;
+  transition: color 0.2s ease;
+}
+
+.nav-heart {
+  position: relative;
+  cursor: pointer;
+}
+
+.heart-badge {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  background: hotpink;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 50%;
+  padding: 3px 6px;
+  min-width: 20px;
+  text-align: center;
+}
+.nav-username {
+  max-width: 160px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: #000;
+  font-weight: 500;
+  line-height: 1;
+}
+.profile-entry:hover {
+  background: rgba(0, 0, 0, 0.06);
+  font-weight: bold;
+  border-radius: 80px;
+}

@@ -1,0 +1,235 @@
+.payment-setup-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 20px;
+  font-family: "Prompt", sans-serif;
+  max-width: 600px;
+  margin: 120px auto 40px auto;
+}
+
+.setup-progress {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-bottom: 60px;
+  flex-wrap: wrap;
+}
+
+.progress-step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  color: #9ca3af;
+  font-size: 15px;
+  transition: color 0.3s ease;
+}
+
+.progress-step svg {
+  font-size: 18px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+/* hover effect */
+.progress-step:hover svg {
+  transform: scale(1.1);
+}
+
+/* active = เขียวสด */
+.progress-step.active {
+  color: #4caf50;
+  font-weight: 700;
+}
+
+/* completed = เขียวเข้ม */
+.progress-step.completed {
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+/* line ระหว่าง step */
+.progress-line {
+  width: 50px;
+  height: 2px;
+  background: #c8e6c9;
+  border-radius: 2px;
+  transition: background 0.3s ease;
+}
+
+.progress-step.completed + .progress-line {
+  background: linear-gradient(90deg, #2e7d32, #4caf50);
+}
+
+.progress-step.active + .progress-line {
+  background: linear-gradient(90deg, #a5d6a7, #66bb6a);
+}
+
+/* ==========================
+   🔸 Card 
+========================== */
+.payment-card {
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  padding: 50px 60px;
+  width: 520px;
+  max-width: 95%;
+  text-align: left;
+  animation: fadeIn 0.4s ease;
+  border-top: 5px solid #4caf50;
+}
+
+.payment-card h2 {
+  color: #1b4332;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.payment-card p {
+  color: #4b5563;
+  font-size: 14px;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+/* ==========================
+   🔘 Input Section
+========================== */
+.input-section {
+  margin-bottom: 20px;
+}
+
+.input-section label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 8px;
+  color: #1b4332;
+  font-size: 14px;
+}
+
+.input-section input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  font-size: 15px;
+  color: #333;
+  background-color: #f9fafb;
+  transition: all 0.3s ease;
+}
+
+.input-section input:focus {
+  border-color: #4caf50;
+  background: #fff;
+  box-shadow: 0 0 6px rgba(76, 175, 80, 0.3);
+  outline: none;
+}
+
+.type-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.type-buttons button {
+  flex: 1;
+  padding: 10px 0;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  background: #fff;
+  color: #333;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.type-buttons button:hover {
+  border-color: #4caf50;
+  background-color: #f1faf3;
+}
+
+.type-buttons button.active {
+  border-color: #4caf50;
+  color: #2e7d32;
+  background-color: #e8f5e9;
+  box-shadow: 0 2px 6px rgba(76, 175, 80, 0.25);
+}
+
+/* ==========================
+   🔘 Buttons
+========================== */
+.buttons-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.next,
+.cancel {
+  flex: 1;
+  text-align: center;
+  padding: 12px 25px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* ปุ่มหลัก (เขียว) */
+.next {
+  background: linear-gradient(135deg, #4caf50, #2e7d32);
+  color: #fff;
+  border: none;
+  box-shadow: 0 5px 12px rgba(46, 125, 50, 0.3);
+}
+
+.next:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #66bb6a, #388e3c);
+  box-shadow: 0 7px 18px rgba(46, 125, 50, 0.4);
+}
+
+/* ปุ่มรอง (ยกเลิก) */
+.cancel {
+  background: #f9fafb;
+  border: 2px solid #cfd8dc;
+  color: #333;
+}
+
+.cancel:hover {
+  background: #e8f5e9;
+  border-color: #4caf50;
+  color: #2e7d32;
+}
+
+/* ==========================
+   Animation & Responsive
+========================== */
+@keyframes fadeIn {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 600px) {
+  .payment-card {
+    padding: 30px 25px;
+  }
+  .buttons-group {
+    flex-direction: column;
+  }
+}

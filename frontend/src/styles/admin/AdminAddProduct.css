@@ -1,0 +1,354 @@
+/* ===== Layout ===== */
+.adminadd-layout {
+  display: flex;
+  background-color: #f2f2f0;
+  min-height: 100vh;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* เนื้อหากลางเต็มพื้นที่ */
+.adminadd-page {
+  flex: 1;
+  background-color: #f2f2f0;
+  padding: 40px 60px;
+  min-height: 100vh;
+  border-radius: 12px;
+  margin-top: 70px; /* ให้เว้น Navbar ด้านบน */
+  box-sizing: border-box;
+}
+
+/* ปรับให้ฟอร์มไม่ติดขอบซ้ายเกินไป */
+.adminadd-page form {
+  max-width: 1200px; /* ขยายให้ใหญ่แต่ไม่ล้นจอ */
+  margin: 0 auto;
+}
+
+.adminadd-page {
+  padding: 30px;
+  min-height: 100vh;
+  border-radius: 12px;
+  margin-top: 50px;
+}
+
+/* ===== Title ===== */
+.adminadd-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+/* ===== Form Card ===== */
+.adminadd-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.adminadd-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Label ===== */
+.adminadd-card label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 10px;
+  color: #374151;
+}
+
+/* ===== Input / Select ===== */
+.adminadd-card input[type="text"],
+.adminadd-card input[type="number"],
+.adminadd-card select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  background: #f9fafb;
+}
+
+.adminadd-card input:focus,
+.adminadd-card select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+  background: #fff;
+}
+
+/* ===== Upload Box ===== */
+.adminadd-file-row {
+  display: flex;
+  gap: 20px;
+}
+
+.adminadd-file-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.adminadd-uploadbox {
+  border: 2px dashed #ccc;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  background: #fafafa;
+  transition: all 0.3s ease;
+}
+
+.adminadd-uploadbox:hover {
+  border-color: #3b82f6;
+  background: #3b83f614;
+}
+
+.adminadd-upload-placeholder {
+  color: #777;
+  font-size: 14px;
+}
+
+.adminadd-upload-icon {
+  font-size: 24px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.adminadd-file-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.adminadd-remove-btn {
+  background: none;
+  border: none;
+  color: crimson;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* ===== Radio ===== */
+.adminadd-radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.adminadd-radio input {
+  display: none;
+}
+
+.adminadd-radiomark {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  margin-right: 8px;
+  border-radius: 50%;
+  border: 2px solid #d1d5db;
+  position: relative;
+  top: 3px;
+  transition: all 0.2s ease;
+}
+
+.adminadd-radio input:checked + .adminadd-radiomark {
+  border-color: #3b82f6;
+  background: #3b82f6;
+  box-shadow: 0 0 6px rgba(59, 130, 246, 0.4);
+}
+
+.adminadd-radio {
+  font-size: 15px;
+  font-weight: 500;
+  color: #374151;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* ===== Buttons ===== */
+.adminadd-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.adminadd-cancel,
+.adminadd-save {
+  padding: 10px 22px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+}
+
+.adminadd-cancel {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.adminadd-cancel:hover {
+  background: #e5e7eb;
+}
+
+.adminadd-save {
+  background: #4caf50;
+  color: #fff;
+}
+
+.adminadd-save:hover {
+  background: #45a045;
+  transform: translateY(-2px);
+}
+
+/* ===== Popup Overlay ===== */
+.adminadd-popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  animation: fadeIn 0.3s ease-in-out;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+/* ===== Popup Box ===== */
+.adminadd-popup-box {
+  background: #ffffff;
+  padding: 30px 24px;
+  border-radius: 18px;
+  width: 420px;
+  max-width: 90%;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  animation: slideUp 0.35s ease-out;
+  position: relative;
+}
+
+/* ===== Icon ===== */
+.adminadd-popup-icon {
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: center;
+}
+
+.adminadd-popup-icon svg {
+  animation: scaleIn 0.4s ease;
+  width: 100px;
+  height: 100px;
+}
+
+.adminadd-popup-box h4 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #111827;
+}
+
+.adminadd-popup-box p {
+  font-size: 15px;
+  color: #4b5563;
+  margin-bottom: 20px;
+}
+
+/* ===== Popup Buttons ===== */
+.adminadd-btn-confirm,
+.adminadd-btn-success {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.adminadd-btn-confirm {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: #fff;
+}
+
+.adminadd-btn-confirm:hover {
+  background: linear-gradient(135deg, #16a34a, #15803d);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(37, 99, 235, 0.25);
+}
+
+.adminadd-btn-success {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: #fff;
+}
+
+.adminadd-btn-success:hover {
+  background: linear-gradient(135deg, #16a34a, #15803d);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(22, 163, 74, 0.25);
+}
+
+/* ===== Animation ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+/* ✅ textarea สำหรับคำอธิบายสินค้า */
+.form-card textarea {
+  width: 100%;
+  min-height: 100px;
+  resize: vertical;
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: "Prompt", sans-serif;
+  color: #333;
+  background-color: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  box-sizing: border-box;
+}
+
+.form-card textarea:focus {
+  outline: none;
+  border-color: #22c55e;
+  box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.2);
+}

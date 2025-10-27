@@ -1,0 +1,142 @@
+.signin-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f2f2f0;
+}
+
+.signin-box {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  animation: fadeIn 0.4s ease;
+}
+
+.signin-title {
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.signin-form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.signin-form label {
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #444;
+  font-weight: 500;
+}
+
+.signin-form input {
+  padding: 10px 14px;
+  margin-bottom: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.signin-form input:focus {
+  border-color: #555;
+}
+
+.password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.password-wrapper input {
+  width: 100%;
+  padding: 10px 40px 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 12px;
+  top: 40%;
+  transform: translateY(-45%);
+  cursor: pointer;
+  color: #888;
+  font-size: 18px;
+}
+
+.login-btn {
+  background: #333;
+  color: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background 0.2s;
+}
+
+.login-btn:hover {
+  background: #000;
+}
+
+.register-btn-wrapper {
+  margin-top: 15px;
+}
+
+.register-btnn {
+  background: transparent;
+  border: 1px solid #333;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  width: 100%;
+  transition: all 0.2s;
+  color: #888;
+  transition: background 0.2s;
+}
+
+.register-btnn:hover {
+  background-color: #fff;
+  color: #333;
+}
+
+.admin-login-link small {
+  font-size: 12px;
+  color: #888;
+  cursor: pointer;
+  display: block;
+  margin-top: 15px;
+  transition: color 0.2s;
+}
+
+.admin-login-link small:hover {
+  color: #333;
+}
+
+.error-message {
+  color: red;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

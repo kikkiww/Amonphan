@@ -1,0 +1,217 @@
+.payment-wrapper {
+  min-height: 100vh;
+  background-color: #f2f2f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  font-family: "Prompt", sans-serif;
+}
+
+.payment-container {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+  padding: 40px 50px;
+  max-width: 900px;
+  width: 100%;
+  animation: fadeIn 0.4s ease;
+}
+
+.payment-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1d1616;
+  margin-bottom: 5px;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 30px;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+
+/* Layout สองคอลัมน์ */
+.order-box {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+  color: #1d1616;
+}
+
+.order-summary,
+.upload-section {
+  flex: 1;
+  background: #fafafa;
+  padding: 25px;
+  border-radius: 14px;
+  border: 1px solid #eee;
+  align-items: center;
+}
+
+.order-summary h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1d1616;
+  margin-bottom: 15px;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+.upload-section h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1d1616;
+  margin-bottom: 15px;
+}
+
+.qr-image {
+  width: 160px;
+  height: 160px;
+  display: block;
+  margin: 0 auto 15px;
+  border-radius: 8px;
+}
+
+.order-info p {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.6;
+  margin: 3px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.timer {
+  text-align: center;
+  margin-top: 12px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #1d1616;
+}
+
+.timer .time {
+  color: #d32f2f;
+}
+.timer .expired {
+  color: #d32f2f;
+}
+
+/* Upload Section */
+.upload-box {
+  border: 2px dashed #ccc;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+  background: #fff;
+  transition: all 0.3s ease;
+}
+
+.upload-box:hover {
+  border-color: #4caf50;
+  background: #f1faf2;
+}
+
+.file-note {
+  font-size: 12px;
+  color: #777;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.file-name {
+  margin-top: 10px;
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+/* ปุ่ม */
+.button-groupp {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.confirm-btn {
+  background: linear-gradient(135deg, #4caf50, #2e7d32);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 25px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+}
+
+.confirm-btn:hover {
+  background: linear-gradient(135deg, #66bb6a, #388e3c);
+  transform: translateY(-2px);
+}
+
+.cancel-btn {
+  background: #f5f5f5;
+  border: 2px solid #ddd;
+  color: #555;
+  border-radius: 10px;
+  padding: 12px 25px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cancel-btn:hover {
+  background: #eeeeee;
+  border-color: #bbb;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .order-box {
+    flex-direction: column;
+  }
+}
+
+.qr-image.expired {
+  opacity: 0.4;
+  filter: grayscale(100%);
+  pointer-events: none;
+}
+
+.no-qr {
+  background: #f5f5f5;
+  padding: 20px;
+  border-radius: 10px;
+  color: #888;
+  text-align: center;
+  font-size: 15px;
+}
+
+.expired-upload {
+  color: #c0392b;
+  font-weight: bold;
+  text-align: center;
+}

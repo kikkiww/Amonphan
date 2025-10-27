@@ -1,0 +1,166 @@
+.shop-dashboard {
+  display: flex;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+  font-family: "Prompt", sans-serif;
+}
+
+.shop-page {
+  flex: 1;
+  padding: 40px;
+}
+
+.dashboard-header h4 {
+  /* font-size: 20px; */
+  font-weight: 600;
+  color: #222;
+  margin-top: 80px;
+  margin-bottom: 20px;
+}
+
+/* === การ์ดรวมยอด === */
+.summary-cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.summary-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  padding: 20px 25px;
+  flex: 1;
+  min-width: 200px;
+  transition: all 0.2s ease-in-out;
+  position: relative;
+}
+
+.summary-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.summary-card h5 {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.summary-card .value {
+  font-size: 22px;
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 8px;
+}
+
+.growth {
+  font-size: 13px;
+  position: absolute;
+  bottom: 15px;
+  right: 20px;
+  padding: 3px 8px;
+  border-radius: 8px;
+}
+
+.growth.positive {
+  color: #2ecc71;
+  background-color: rgba(46, 204, 113, 0.1);
+}
+
+.growth.negative {
+  color: #e74c3c;
+  background-color: rgba(231, 76, 60, 0.1);
+}
+
+.loading,
+.error-message {
+  padding: 30px;
+  text-align: center;
+  font-size: 16px;
+}
+.chart-section {
+  background: #fff;
+  border-radius: 12px;
+  margin-top: 30px;
+  padding: 25px 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.chart-section h5 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical line {
+  stroke-opacity: 0.6;
+}
+
+.recharts-tooltip-wrapper {
+  font-family: "Prompt", sans-serif;
+}
+.period-selector {
+  display: flex;
+  background: #f3f4f6;
+  border-radius: 50px;
+  padding: 4px;
+  gap: 6px;
+  justify-content: center;
+  align-items: center;
+}
+
+.period-selector button {
+  flex: 1;
+  border: none;
+  border-radius: 50px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #555;
+  background: transparent;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.period-selector button:hover {
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.period-selector button.active {
+  background: linear-gradient(135deg, #ff6b6b, #ff4d4f);
+  color: white;
+  box-shadow: 0 4px 10px rgba(255, 77, 79, 0.3);
+  font-weight: 600;
+  transform: scale(1.03);
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.chart-tooltip {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 10px 15px;
+}
+
+.chart-tooltip .label {
+  margin: 0;
+  font-weight: 600;
+  color: #333;
+}
+
+.chart-tooltip .value {
+  margin: 0;
+  color: #2ecc71;
+  font-size: 13px;
+}

@@ -1,0 +1,67 @@
+.card {
+  position: relative;
+  width: 200px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  text-align: center;
+  margin: 15px;
+}
+.card img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  will-change: transform;
+}
+
+.card img:hover {
+  transform: scale(1.02); /* ซูมขยาย 5% */
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.card-body {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card-body h3 {
+  font-size: 16px;
+  margin: 8px 0 4px;
+  color: #333;
+}
+
+.card-body p {
+  font-size: 14px;
+  color: #666;
+}
+
+.favorite-icon {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.favorite-icon:hover {
+  background-color: #ededed;
+  transform: scale(1.2);
+}
+
+.heart {
+  font-size: 20px;
+  color: black;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.heart.active {
+  color: red;
+  transform: scale(1.2);
+}

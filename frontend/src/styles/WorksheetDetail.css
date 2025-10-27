@@ -1,0 +1,324 @@
+.container {
+  padding: 10px;
+  background-color: #f2f2f0;
+  min-height: 100vh;
+}
+.worksheet-detail {
+  max-width: 1000px;
+  margin: 80px auto 40px auto;
+  display: flex;
+  gap: 40px;
+  font-family: "Arial", sans-serif;
+  color: #333;
+}
+
+.worksheet-detail .image-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.worksheet-detail img {
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.image-container,
+.sample_files {
+  width: 150px;
+}
+
+.image-container img,
+.sample_files img {
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.worksheet-detail .info-container {
+  flex: 1;
+}
+
+.worksheet-detail h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.worksheet-detail .subtitle {
+  justify-content: flex-start;
+  /* align-items: flex-start; */
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.worksheet-detail .price {
+  color: #e53935;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin: 1rem 0;
+}
+
+.worksheet-detail .details p {
+  padding: 10px 0;
+  margin: 0.2rem 0;
+  font-size: 1rem;
+}
+
+.buttons {
+  border-bottom: thin solid #909497;
+  padding: 15px 0;
+}
+.worksheet-detail .buttons {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.worksheet-detail .buttons button {
+  padding: 12px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.worksheet-detail .buttons .add-cart {
+  background-color: #f2f2f0;
+  color: black;
+  border: 2px solid #e7e7e7;
+  flex: 1;
+}
+
+.worksheet-detail .buttons .add-cart:hover {
+  background-color: #f2f2f0;
+  color: black;
+  border: 2px solid #555555;
+}
+.worksheet-detail .buy {
+  flex: 2;
+  background-color: #66bb6a;
+  color: #fff;
+}
+
+.worksheet-detail .buy:hover {
+  background-color: #4caf50;
+}
+
+/*  FAVORITES & STORE  */
+
+.worksheet-detail .favorites {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 1rem;
+  cursor: pointer;
+  color: #555;
+
+  padding: 10px;
+}
+
+.worksheet-detail .store {
+  border: 1px solid #ddd;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 4px;
+}
+
+.worksheet-detail .store img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.worksheet-detail .store-name {
+  font-weight: bold;
+}
+
+.overlay-preview {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  overflow-y: auto;
+  padding: 20px;
+}
+
+.overlay-content {
+  position: relative;
+  background-color: #fff;
+  padding: 20px;
+  max-width: 90%;
+  max-height: 90%;
+  overflow-y: auto;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.close-overlay {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #e5e5e5;
+  color: black;
+  border: none;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  font-size: 18px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background 0.3s ease;
+}
+
+.close-overlay:hover {
+  background: #d32f2f;
+}
+
+.pdf-grid-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: 40px; /* ระยะห่างจากปุ่มปิด */
+}
+
+.pdf-page-wrapper canvas {
+  border: 1px solid #ccc;
+  width: 100%;
+  height: auto;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+/* 🔹 พื้นหลังโปร่งแสง */
+.cart-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease;
+}
+
+/* 🔹 กล่อง Popup */
+.cart-modal {
+  background: #fff;
+  border-radius: 10px;
+  padding: 35px 45px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  min-width: 320px;
+  animation: slideUp 0.35s ease;
+}
+
+.cart-message {
+  font-size: 18px;
+  font-weight: 500;
+  color: #111;
+  margin-bottom: 25px;
+}
+
+.cart-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn-close,
+.btn-show {
+  padding: 10px 28px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.btn-close {
+  background-color: #fff;
+  color: #000;
+}
+
+.btn-close:hover {
+  background-color: #f0f0f0;
+}
+
+.btn-show {
+  background-color: #66bb6a;
+  color: #fff;
+  border: none;
+}
+
+.btn-show:hover {
+  background-color: #4caf50;
+}
+
+/* 🔹 Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(25px);
+    opacity: 0.8;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+.favorite-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  margin-top: 15px;
+  /* background-color: #f3f3f2; */
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+  width: fit-content;
+}
+
+.fav-icon {
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.favorite-wrapper:hover .fav-icon {
+  transform: scale(1.1);
+}
+
+.fav-text {
+  font-weight: 600;
+  color: #000;
+  font-size: 14px;
+}
+.subtitle {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  white-space: pre-wrap;
+  line-height: 1.6;
+  margin-top: 10px;
+  color: #444;
+}

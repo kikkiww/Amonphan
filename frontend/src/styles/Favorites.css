@@ -1,0 +1,221 @@
+.favorite-container {
+  padding: 60px;
+  background: #f2f2f0;
+  min-height: 100vh;
+  font-family: "Prompt", sans-serif;
+}
+
+.favorite-container h2 {
+  font-size: 28px;
+  margin-bottom: 35px;
+  color: #222;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 600;
+}
+
+.favorite-container p {
+  font-size: 16px;
+  color: #555;
+}
+
+.favorite-item {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  padding: 20px 25px;
+  border-radius: 14px;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+  position: relative;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.favorite-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.remove-btn {
+  background: none;
+  border: none;
+  font-size: 22px;
+  color: #888;
+  cursor: pointer;
+  margin-right: 20px;
+  transition: color 0.2s;
+}
+
+.remove-btn:hover {
+  color: #e74c3c;
+}
+
+.preview-img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border: 2px solid #eee;
+  border-radius: 10px;
+  margin-right: 25px;
+  transition: transform 0.25s ease;
+}
+
+.favorite-item:hover .preview-img {
+  transform: scale(1.05);
+}
+
+.no-image {
+  width: 90px;
+  height: 90px;
+  background: #f0f0f0;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #999;
+  font-size: 13px;
+  margin-right: 25px;
+}
+
+.item-info {
+  flex: 1;
+  color: #000;
+}
+
+.item-info strong {
+  display: block;
+  font-size: 17px;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 6px;
+}
+
+.item-info b {
+  font-weight: 500;
+  color: #555;
+}
+
+.fa-item-price {
+  font-size: 18px;
+  color: #e53935;
+  font-weight: 600;
+  margin-right: 30px;
+  min-width: 80px;
+  text-align: right;
+}
+
+.add-cart-btn {
+  background: #4caf50;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+  transition: all 0.25s ease;
+  box-shadow: 0 3px 6px rgba(72, 187, 120, 0.3);
+}
+
+.add-cart-btn:hover {
+  background: #43a047;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 10px rgba(72, 187, 120, 0.4);
+}
+
+.no-fav {
+  font-style: italic;
+  color: #999;
+  text-align: center;
+  margin-top: 60px;
+  font-size: 16px;
+}
+
+/* ✅ Overlay Modern Style */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(17, 17, 17, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(4px);
+  z-index: 1000;
+  animation: fadeInOverlay 0.3s ease;
+}
+
+.overlay-box {
+  background: #ffffff;
+  padding: 45px 60px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+  animation: popIn 0.35s ease;
+}
+
+.overlay-box p {
+  font-size: 18px;
+  color: #2c3e50;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.overlay-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.overlay-buttons button {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+.overlay-buttons button:first-child {
+  background: #f2f2f2;
+  color: #333;
+}
+
+.overlay-buttons button:first-child:hover {
+  background: #ddd;
+}
+
+.overlay-buttons button:last-child {
+  background: linear-gradient(135deg, #4caf50, #2e7d32);
+  color: #fff;
+  box-shadow: 0 3px 8px rgba(72, 187, 120, 0.3);
+}
+
+.overlay-buttons button:last-child:hover {
+  background: linear-gradient(135deg, #43a047, #1b5e20);
+  transform: translateY(-2px);
+}
+
+@keyframes fadeInOverlay {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes popIn {
+  from {
+    transform: scale(0.85);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

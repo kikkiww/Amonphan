@@ -1,0 +1,51 @@
+#root {
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+.card {
+  padding: 2em;
+}
+
+.page-layout {
+  display: flex;
+  padding-top: 100px;
+  min-height: 100vh;
+  background-color: #f2f2f0;
+}
+
+.sidebar {
+  width: 250px;
+  padding: 20px;
+  background-color: #f2f2f0;
+}
+
+.page-content {
+  flex: 1;
+  padding: 20px;
+}
+
+.worksheet-grid {
+  display: grid;
+  gap: 20px;
+  justify-content: start;
+  padding: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+}
+
+.worksheet-grid p {
+  color: black;
+}
+.title {
+  color: #999;
+  border-top: thin solid #ccc;
+  border-bottom: thin solid #ccc;
+  padding: 13px 0;
+  margin-bottom: 20px;
+  font-size: 16px;
+  font-weight: lighter;
+}
+.title strong {
+  color: black;
+  font-size: medium;
+}

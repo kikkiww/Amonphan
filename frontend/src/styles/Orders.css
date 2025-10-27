@@ -1,0 +1,170 @@
+.user-layout {
+  display: flex;
+  background-color: #f5f5f5;
+}
+
+.orders-page {
+  flex: 1;
+  background-color: #f2f2f0;
+  padding: 40px 60px;
+  min-height: 100vh;
+  padding-top: 135px;
+  color: #000;
+}
+
+.order-tabs {
+  display: flex;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.order-tabs button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: #f2f2f0;
+  cursor: pointer;
+  font-weight: lighter;
+  color: #333;
+  transition: 0.3s;
+}
+
+.order-tabs button.active {
+  color: #000;
+  border-bottom: 3px solid #000;
+  font-weight: bold;
+}
+
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #000;
+}
+
+.orders-table th,
+.orders-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.orders-table tr {
+  transition: all 0.2s ease;
+}
+
+.orders-table tr:hover {
+  background-color: #fafafa;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.upload-btn,
+.details-btn,
+.swal2-confirm,
+.swal2-cancel {
+  font-family: "Prompt", sans-serif;
+  font-weight: 600;
+  border-radius: 10px;
+  transition: all 0.25s ease-in-out;
+  padding: 10px 15px;
+}
+
+.upload-btn,
+.swal2-confirm {
+  background: linear-gradient(135deg, #4caf50, #2e7d32) !important;
+  color: #fff !important;
+  border: none !important;
+}
+
+.upload-btn:hover,
+.swal2-confirm:hover {
+  background: linear-gradient(135deg, #66bb6a, #388e3c) !important;
+  transform: translateY(-2px);
+}
+
+.details-btn {
+  background: #e8f5e9;
+  border: 1px solid #4caf50;
+  color: #2e7d32;
+  padding: 8px 18px;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.details-btn:hover {
+  background: linear-gradient(135deg, #4caf50, #2e7d32);
+  color: #fff;
+  border-color: transparent;
+}
+
+.swal2-cancel {
+  background: #ffffff !important;
+  color: #2e7d32 !important;
+  border: 2px solid #4caf50 !important;
+}
+
+.swal2-cancel:hover {
+  background: #4caf50 !important;
+  color: #fff !important;
+  transform: translateY(-1px);
+}
+
+.swal2-popup {
+  border-radius: 1rem !important;
+  font-family: "Prompt", sans-serif;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25) !important;
+  padding: 1.5rem !important;
+}
+
+.swal2-confirm {
+  background: linear-gradient(135deg, #4caf50, #2e7d32) !important;
+  border-radius: 10px !important;
+  font-weight: 600 !important;
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3) !important;
+  transition: all 0.3s ease;
+}
+
+.swal2-confirm:hover {
+  background: linear-gradient(135deg, #66bb6a, #388e3c) !important;
+  transform: translateY(-2px);
+}
+.status-cell {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 12px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 500;
+  text-align: center;
+  white-space: nowrap;
+  background-color: transparent;
+  vertical-align: middle;
+  height: auto;
+  line-height: 1;
+  margin-top: 15px;
+}
+
+.status-1 {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.status-2 {
+  background-color: #cce5ff;
+  color: #004085;
+}
+
+.status-3 {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.status-4,
+.status-5 {
+  background-color: #f8d7da;
+  color: #721c24;
+}

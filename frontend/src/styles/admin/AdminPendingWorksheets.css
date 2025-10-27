@@ -1,0 +1,204 @@
+.admin-product-layout {
+  display: flex;
+
+  min-height: 100vh;
+  font-family: "Prompt", sans-serif;
+}
+
+.admin-product-content {
+  flex: 1;
+  padding: 90px 40px 60px;
+  color: #333;
+  padding-top: 80px;
+}
+
+.admin-product-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 25px;
+  padding-top: 80px;
+}
+
+/* ===== ตาราง ===== */
+.admin-product-table {
+  width: 100%;
+  max-width: 1450px; /* ✅ ความกว้างสูงสุด */
+  margin: 0 auto;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.admin-product-table th,
+.admin-product-table td {
+  text-align: left;
+  padding: 14px 18px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.admin-product-table th {
+  background: #f9fafb;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 13px;
+  color: #444;
+}
+
+.admin-product-table tr:hover {
+  background: #f7fdf9;
+  transition: background 0.3s ease;
+}
+
+/* ===== ป้ายสถานะ ===== */
+.admin-product-status {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.admin-product-status.pending {
+  background: #fff8e1;
+  color: #e6a500;
+}
+
+/* ===== ปุ่มตรวจสอบ ===== */
+.admin-product-approve-btn {
+  background: linear-gradient(135deg, #4caf50, #2e7d32);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 3px 10px rgba(76, 175, 80, 0.25);
+}
+
+.admin-product-approve-btn:hover {
+  background: linear-gradient(135deg, #66bb6a, #388e3c);
+  transform: translateY(-2px);
+}
+
+/* ===== Modal Overlay ===== */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  backdrop-filter: blur(4px);
+  margin-top: 80px;
+}
+
+/* ===== กล่อง Modal ===== */
+.modal-box {
+  background: #fff;
+  border-radius: 16px;
+  padding: 30px 35px;
+  width: 600px;
+  max-width: 90%;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.3s ease;
+  position: relative;
+}
+
+.modal-box h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #2e7d32;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 8px;
+}
+
+/* ===== เนื้อหาใน Modal ===== */
+.modal-box p {
+  font-size: 15px;
+  color: #333;
+  margin: 6px 0;
+  line-height: 1.5;
+}
+
+.modal-box img {
+  display: block;
+  width: 220px;
+  border-radius: 10px;
+  margin: 15px auto;
+  border: 1px solid #ddd;
+}
+
+/* ===== ปุ่มใน Modal ===== */
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.approve-btn {
+  background: linear-gradient(135deg, #4caf50, #2e7d32);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 3px 10px rgba(76, 175, 80, 0.25);
+}
+.approve-btn:hover {
+  background: linear-gradient(135deg, #66bb6a, #388e3c);
+  transform: translateY(-2px);
+}
+
+.reject-btn {
+  background-color: #e74c3c;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 3px 10px rgba(231, 76, 60, 0.25);
+}
+.reject-btn:hover {
+  background-color: #c0392b;
+  transform: translateY(-2px);
+}
+
+/* ===== Animation ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 992px) {
+  .admin-product-content {
+    padding: 80px 20px;
+  }
+  .admin-product-table {
+    max-width: 100%;
+  }
+  .modal-box {
+    width: 90%;
+  }
+}

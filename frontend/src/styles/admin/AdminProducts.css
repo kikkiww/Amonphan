@@ -1,0 +1,239 @@
+.admin-product-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f2f2f0;
+}
+
+.admin-product-content {
+  padding: 30px;
+  min-height: 100vh;
+  color: #222;
+}
+
+.admin-product-page-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.admin-product-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.admin-product-table th {
+  background: #f3f4f6;
+  text-align: left;
+  padding: 14px 16px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #333;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.admin-product-table td {
+  padding: 12px 16px;
+  font-size: 14px;
+  border-bottom: 1px solid #eee;
+}
+
+.admin-product-table tr:hover {
+  background: #f9fafb;
+}
+
+.admin-product-status {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.admin-product-status.pending {
+  background: #fff7ed;
+  color: #d97706;
+}
+
+.admin-product-approve-btn {
+  background: #22c55e;
+  border: none;
+  color: #fff;
+  font-size: 14px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.admin-product-approve-btn:hover {
+  background: #16a34a;
+  transform: translateY(-1px);
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+}
+
+.modal-box {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px 30px;
+  width: 400px;
+  max-width: 95%;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.3s ease;
+}
+
+.modal-box h3 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.approve-btn {
+  background: #22c55e;
+  border: none;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.reject-btn {
+  background: #ef4444;
+  border: none;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+/* ส่วน Modal */
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-box {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 650px; /* เพิ่มความกว้างรองรับรายละเอียดและรูป */
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.modal-box h3 {
+  margin-top: 0;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+/* New: Grid layout for product details */
+.product-details-grid {
+  display: flex;
+  gap: 20px;
+}
+
+.product-details-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-details-col.preview-col {
+  flex: 0 0 30%; /* ให้คอลัมน์รูปเล็กกว่า */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 10px;
+}
+
+.modal-box p {
+  margin: 5px 0;
+  line-height: 1.4;
+}
+
+.modal-box b {
+  display: inline-block;
+  min-width: 90px;
+}
+
+.modal-actions {
+  margin-top: 25px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.approve-btn,
+.reject-btn {
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  border: none;
+  transition: background-color 0.2s;
+}
+
+.approve-btn {
+  background-color: #2a9d8f; /* สีเขียว */
+  color: white;
+}
+
+.approve-btn:hover {
+  background-color: #218578;
+}
+
+.reject-btn {
+  background-color: #e76f51; /* สีแดง */
+  color: white;
+}
+
+.reject-btn:hover {
+  background-color: #d15c40;
+}
+
+.view-pdf-btn {
+  background-color: #f4a261; /* สีส้ม */
+  color: white;
+  padding: 8px 15px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.view-pdf-btn:hover {
+  background-color: #e09355;
+}

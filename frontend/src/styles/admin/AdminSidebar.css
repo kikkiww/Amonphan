@@ -1,0 +1,80 @@
+.adminsidebar {
+  width: 250px;
+  padding: 30px 20px;
+  background-color: #f5f5f5;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-top: 75px;
+}
+
+.adminsidebar-top {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.profile-info {
+  text-align: center;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.profile-info .avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.profile-info h4 {
+  font-size: 16px;
+  margin: 5px 0;
+  text-align: left;
+  color: #000;
+}
+
+.profile-info p {
+  color: #666;
+  font-size: 14px;
+  text-align: left;
+  border-bottom: thin solid #909497;
+  padding: 2px 0 8px 0;
+  margin-top: 2px;
+}
+
+.adminsidebar-menu {
+  list-style: none;
+  padding: 4px 0 12px 0;
+  margin-top: 0;
+}
+
+.adminsidebar-menu li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  padding: 10px 12px;
+  cursor: pointer;
+  color: #333;
+  position: relative;
+  border-radius: 80px;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.1s ease;
+}
+
+.adminsidebar-menu li:hover {
+  background-color: #ededed;
+  color: #000;
+  transform: translateX(2px);
+  font-weight: bold;
+  border-radius: 80px;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: inherit;
+  width: 100%;
+}
